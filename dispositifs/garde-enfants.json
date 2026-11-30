@@ -30,6 +30,11 @@
       "verifie_le": "2026-11-06"
     }
   ],
-  "echeances": [],
-  "maj": "2026-11-06"
+  "echeances": [
+    {
+      "date": "2026-12-10",
+      "libelle": "Dernier jour pour modifier l'avance de 60 % de réductions et crédits d'impôt qui sera versée en janvier 2027 (calculée sur les dépenses de 2025)"
+    }
+  ],
+  "maj": "2026-11-30"
 }

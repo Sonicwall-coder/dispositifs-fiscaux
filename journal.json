@@ -90,5 +90,39 @@
   "resultat": "rien de nouveau",
   "changements": [],
   "duree_s": 90
+ },
+ {
+  "date": "2026-11-30",
+  "heure": "04:15",
+  "moteur": "routine Claude (Sonnet)",
+  "jour_de_veille": true,
+  "listes_lues": 2,
+  "pages_lues": 1,
+  "nouveautes": 6,
+  "resultat": "base mise à jour",
+  "changements": [
+   {
+    "fiche": "emploi-domicile",
+    "champ": "echeances",
+    "avant": "—",
+    "apres": "10/12/2026 : date limite pour modifier l'avance de réductions/crédits d'impôt",
+    "source": "https://www.service-public.gouv.fr/particuliers/actualites/A17881"
+   },
+   {
+    "fiche": "garde-enfants",
+    "champ": "echeances",
+    "avant": "—",
+    "apres": "10/12/2026 : date limite pour modifier l'avance de réductions/crédits d'impôt",
+    "source": "https://www.service-public.gouv.fr/particuliers/actualites/A17881"
+   },
+   {
+    "fiche": "dons",
+    "champ": "echeances",
+    "avant": "—",
+    "apres": "10/12/2026 : date limite pour modifier l'avance de réductions/crédits d'impôt",
+    "source": "https://www.service-public.gouv.fr/particuliers/actualites/A17881"
+   }
+  ],
+  "duree_s": 240
  }
 ]
