@@ -124,5 +124,17 @@
    }
   ],
   "duree_s": 240
+ },
+ {
+  "date": "2026-12-03",
+  "heure": "04:10",
+  "moteur": "routine Claude (Sonnet)",
+  "jour_de_veille": true,
+  "listes_lues": 2,
+  "pages_lues": 2,
+  "nouveautes": 2,
+  "resultat": "rien de nouveau",
+  "changements": [],
+  "duree_s": 300
  }
 ]
