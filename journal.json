@@ -268,5 +268,17 @@
   "resultat": "rien de nouveau",
   "changements": [],
   "duree_s": 60
+ },
+ {
+  "date": "2026-12-23",
+  "heure": "04:10",
+  "moteur": "routine Claude (Sonnet)",
+  "jour_de_veille": true,
+  "listes_lues": 2,
+  "pages_lues": 0,
+  "nouveautes": 1,
+  "resultat": "rien de nouveau",
+  "changements": [],
+  "duree_s": 60
  }
 ]
